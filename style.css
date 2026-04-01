@@ -1,0 +1,139 @@
+/* --- Desktop Styles (Default) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #fff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-weight: 500;
+}
+
+.username-btn {
+    background: #e1f5fe;
+    color: #03a9f4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    min-height: 80vh;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: #333;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #03a9f4;
+}
+
+.hero-content p {
+    color: #888;
+    margin: 20px 0;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.cta-btn {
+    background: #03a9f4;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* --- Tablet View (Max-width: 1024px) --- */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 20px 5%;
+    }
+    
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+}
+
+/* --- Mobile View (Max-width: 600px) --- */
+@media (max-width: 600px) {
+    /* Task: Hide nav links, keep Logo and Username */
+    .nav-links {
+        display: none;
+    }
+
+    /* Task: Change Hero to Column layout */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .hero-content {
+        order: 1; /* Keep text at the top */
+    }
+
+    .hero-content p {
+        margin: 20px auto;
+    }
+
+    .hero-image {
+        order: 2; /* Image goes below text */
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .hero-image img {
+        max-width: 280px;
+    }
+}
